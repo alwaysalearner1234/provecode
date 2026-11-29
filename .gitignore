@@ -1,0 +1,10 @@
+node_modules/
+.env
+.venv/
+__pycache__/
+.DS_Store
+dist/
+backend/piston-packages/
+.env.local
+.env.*.local
+demo/
